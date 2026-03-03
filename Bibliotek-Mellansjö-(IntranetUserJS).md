@@ -51,3 +51,15 @@ Sparar de senaste låntagarna som lånat eller återlämnat. Klickar man på Fle
 Knappar för att kopiera streckkod och Återlämna exemplar visas för varje titel på utlåningssidan för låntagaren.
 
 <img width="499" height="107" alt="image" src="https://github.com/user-attachments/assets/f05a2f19-2224-4f4e-b2d0-8859cf45b4ca" />
+
+### [SPARADE LÅN - Varning med datum](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_sparade-lan-varning.js)
+Vid försök av lån tidigare lånad bok så anges nu senast lånat datum i bekräftelserutan, även om annan streckkod av samma titel försöker lånas.
+
+<img width="371" height="316" alt="image" src="https://github.com/user-attachments/assets/ff61672e-80a5-4d18-ab08-ef229e16b094" />
+
+### [Senaste katalogposter-lista](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_senaste-katalogpostlista.js)
+
+Lista över alla senaste katalogposter man öppnat.
+
+<img width="456" height="270" alt="image" src="https://github.com/user-attachments/assets/ea644ca8-9d1a-4c4d-ba33-ead988137818" />
+
