@@ -1,1 +1,1 @@
-[Bibliotek Mellansjö - IntranetUserJS](https://github.com/koha-se/koha-misc/wiki/Bibliotek-Mellansj%C3%B6s-(IntranetUserJS))
+[Bibliotek Mellansjö - IntranetUserJS](https://github.com/koha-se/koha-misc/wiki/Bibliotek-Mellansj%C3%B6-(IntranetUserJS))
