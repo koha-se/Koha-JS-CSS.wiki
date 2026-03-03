@@ -1,7 +1,7 @@
 ## Bibliotek Mellansjö
 
 ### Allmäna
-[Väntfunktion](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_waitfunction.js)
+[Väntfunktion](https://github.com/koha-se/koha-misc/wiki/Javascript/_edit#v%C3%A4ntfunktion)
 
 ### Låntagare
 [Stor bokstav i början på alla namn och adresser på låntagaranmälan och redigering](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_Inledande-stor-bokstav.js)
@@ -20,4 +20,15 @@
 [Spara senaste låntagare som lånat eller återlämnat](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_Spara-senaste-lantagare.js)
 
 [Knappar Kopiera streckkod och Återlämna bredvid streckkod på utlåningssidan](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_knappar-utlaningssida.js)
+
+
+
+***
+
+### Väntfunktion
+Lägg denna högst upp i IntranetUserJS under `$(document).ready(function() {`
+
+Viktig funktion för att scripten ska fungera.
+
+[Visa script](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_waitfunction.js)
 
