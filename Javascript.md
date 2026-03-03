@@ -11,7 +11,7 @@
 [Tillåt endast siffror i personnummer och mobiltelefonnummer](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_endast_siffror-mobil-personnr.js)
 
 ### Cirkulation
-[Låna om-knapp för varje utlånat exemplar](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_Lana-om-knapp-varje-exemplar.js)
+[Låna om-knapp för varje utlånat exemplar](https://github.com/koha-se/koha-misc/wiki/L%C3%A5na-om%E2%80%90knapp-f%C3%B6r-varje-utl%C3%A5nat-exemplar)
 
 [Hämta mer information om reservationer på återlämningssidan och automatisk utskrift av kvitto vid ENTER-tryckning](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_Mer-info-om-reservationer.js)
 
