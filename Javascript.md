@@ -1,16 +1,16 @@
-## Bibliotek Mellansjö
+# Bibliotek Mellansjö
 
-### Allmäna
+## Allmäna
 [Väntfunktion](#v%C3%A4ntfunktion)
 
-### Låntagare
+## Låntagare
 [Stor bokstav i början på alla namn och adresser på låntagaranmälan och redigering](#stor-bokstav-i-b%C3%B6rjan-p%C3%A5-alla-namn-och-adresser-p%C3%A5-l%C3%A5ntagaranm%C3%A4lan-och-redigering)
 
 [Endast småbokstäver i e-postfält](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_e-post-sma-bokstaver.js)
 
 [Tillåt endast siffror i personnummer och mobiltelefonnummer](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_endast_siffror-mobil-personnr.js)
 
-### Cirkulation
+## Cirkulation
 [Låna om-knapp för varje utlånat exemplar](https://github.com/koha-se/koha-misc/wiki/L%C3%A5na-om%E2%80%90knapp-f%C3%B6r-varje-utl%C3%A5nat-exemplar)
 
 [Hämta mer information om reservationer på återlämningssidan och automatisk utskrift av kvitto vid ENTER-tryckning](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_Mer-info-om-reservationer.js)
