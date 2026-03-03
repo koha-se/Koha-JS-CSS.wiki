@@ -1,7 +1,7 @@
 ## Bibliotek Mellansjö
 
 ### Allmäna
-[Väntfunktion](https://github.com/koha-se/koha-misc/wiki/Javascript/_edit#v%C3%A4ntfunktion)
+[Väntfunktion](https://github.com/koha-se/koha-misc/wiki/Javascript#v%C3%A4ntfunktion)
 
 ### Låntagare
 [Stor bokstav i början på alla namn och adresser på låntagaranmälan och redigering](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_Inledande-stor-bokstav.js)
