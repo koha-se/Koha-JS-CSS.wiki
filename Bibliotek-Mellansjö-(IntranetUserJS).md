@@ -1,14 +1,14 @@
 # Bibliotek Mellansjö
 
 ## Allmäna
-[Väntfunktion](#v%C3%A4ntfunktion)
+[Väntfunktion](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_waitfunction.js)
 
 > Lägg denna högst upp i IntranetUserJS under `$(document).ready(function() {`
 
 > Viktig funktion för att scripten ska fungera.
 
 ## Låntagare
-[Stor bokstav i början på alla namn och adresser på låntagaranmälan och redigering](#stor-bokstav-i-b%C3%B6rjan-p%C3%A5-alla-namn-och-adresser-p%C3%A5-l%C3%A5ntagaranm%C3%A4lan-och-redigering)
+[Stor bokstav i början på alla namn och adresser på låntagaranmälan och redigering](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_Inledande-stor-bokstav.js)
 > Tvingar stor bokstav i början på alla namn och adresser på låntagaranmälan och redigering.
 
 [Endast småbokstäver i e-postfält](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_e-post-sma-bokstaver.js)
@@ -45,16 +45,3 @@
 > <img width="499" height="107" alt="image" src="https://github.com/user-attachments/assets/f05a2f19-2224-4f4e-b2d0-8859cf45b4ca" />
 
 
-***
-
-### Väntfunktion
-Lägg denna högst upp i IntranetUserJS under `$(document).ready(function() {`
-
-Viktig funktion för att scripten ska fungera.
-
-[Visa script](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_waitfunction.js)
-
-### Stor bokstav i början på alla namn och adresser på låntagaranmälan och redigering
-Tvingar stor bokstav i början på alla namn och adresser på låntagaranmälan och redigering.
-
-[Visa script](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_Inledande-stor-bokstav.js)
