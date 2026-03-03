@@ -4,7 +4,7 @@
 [Väntfunktion](#v%C3%A4ntfunktion)
 
 ### Låntagare
-[Stor bokstav i början på alla namn och adresser på låntagaranmälan och redigering](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_Inledande-stor-bokstav.js)
+[Stor bokstav i början på alla namn och adresser på låntagaranmälan och redigering](#stor-bokstav-i-b%C3%B6rjan-p%C3%A5-alla-namn-och-adresser-p%C3%A5-l%C3%A5ntagaranm%C3%A4lan-och-redigering)
 
 [Endast småbokstäver i e-postfält](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_e-post-sma-bokstaver.js)
 
@@ -32,3 +32,7 @@ Viktig funktion för att scripten ska fungera.
 
 [Visa script](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_waitfunction.js)
 
+### Stor bokstav i början på alla namn och adresser på låntagaranmälan och redigering
+Tvingar stor bokstav i början på alla namn och adresser på låntagaranmälan och redigering.
+
+[Visa script](https://github.com/koha-se/koha-misc/blob/master/javascript/IntranetUserJS/BM_Inledande-stor-bokstav.js)
